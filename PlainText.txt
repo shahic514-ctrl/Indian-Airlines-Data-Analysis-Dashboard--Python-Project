@@ -1,0 +1,12 @@
+Indian-Airlines-Data-Analysis/
+│
+├── app.py
+├── Indian_Airlines_Dataset.xlsx
+├── requirements.txt
+├── README.md
+│
+├── images/
+│   └── dashboard.png
+│
+└── data/
+    └── Flight_Data.csv
